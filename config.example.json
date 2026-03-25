@@ -1,0 +1,13 @@
+{
+  "setupCodegenStartUrl": "https://www.linkedin.com/feed",
+  "message": "Hi,\n\nReplace this text in config.json with your outreach message.\n\nBest regards,\nYour Name",
+  "peopleToSkip": [],
+  "searchUrl": "https://www.linkedin.com/search/results/people/?keywords=talent%20acquisition&origin=FACETED_SEARCH&network=%5B%22F%22%5D",
+  "resumePath": "resume.pdf",
+  "userDataDir": "linkedin-session",
+  "sentByMarker": "Your Name",
+  "browser": {
+    "headless": false,
+    "slowMo": 100
+  }
+}

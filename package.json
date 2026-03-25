@@ -1,0 +1,19 @@
+{
+  "name": "linkedin-agent",
+  "version": "1.0.0",
+  "description": "Playwright automation for LinkedIn outreach (configure via config.json; use npm run setup for first-time setup).",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": ["playwright", "linkedin", "automation"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2"
+  }
+}

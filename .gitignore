@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# Browser profile (cookies, session — never commit)
+linkedin-session/
+
+# Local config (use config.example.json in repo)
+config.json
+
+# Default resume path from example config
+resume.pdf
+
+# Env / secrets
+.env
+.env.*
+
+# Package manager logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# macOS
+.DS_Store
